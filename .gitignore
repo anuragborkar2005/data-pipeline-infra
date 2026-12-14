@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars.json
+*.auto.tfvars
+!terraform.tfvars
+tfplan
+plan.json
+build/
+__pycache__/
+*.pyc
+.DS_Store

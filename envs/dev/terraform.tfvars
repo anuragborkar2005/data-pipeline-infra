@@ -1,0 +1,10 @@
+project_name           = "acme"
+environment            = "dev"
+aws_region             = "us-east-1"
+single_nat_gateway     = true
+force_destroy          = true
+glue_workers           = 2
+enable_redshift        = false
+redshift_base_capacity = 8
+monthly_budget_usd     = "500"
+budget_email           = "data-leads@acme.com"
